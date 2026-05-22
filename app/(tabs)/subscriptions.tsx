@@ -1,12 +1,16 @@
-import { View, Text } from 'react-native'
-import React from 'react'
+import { styled } from "nativewind";
+import { Text } from 'react-native';
+import { SafeAreaView as RNSafeAreaView } from "react-native-safe-area-context";
 
-const subscriptions = () => {
-  return (
-    <View>
-      <Text>subscriptions</Text>
-    </View>
-  )
+const SafeAreaView = styled(RNSafeAreaView)
+
+
+const Subscriptions = () => {
+    return (
+        <SafeAreaView className="flex-1 bg-background p-5">
+            <Text>subscriptions</Text>
+        </SafeAreaView>
+    )
 }
 
-export default subscriptions
+export default Subscriptions
